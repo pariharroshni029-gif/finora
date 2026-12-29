@@ -1,0 +1,18 @@
+h2 { font-size: 1.05rem; margin-bottom: 1rem; }
+.side { background: #14213d !important; color: #fff; padding: 1.25rem; }
+.side nav { display: flex; flex-direction: column; gap: .25rem; width: 100%; }
+.side nav a, .side nav button { display: flex; gap: .75rem; padding: .7rem .8rem; border: 0; border-radius: 10px; background: none; color: #dfe2f4; text-align: left; text-decoration: none; font-weight: 700; }
+.side nav a:hover, .side nav button:hover, .side nav a[href="#top"], .side nav a[aria-current] { background: rgba(185, 179, 245, .2); color: #fff; }
+.top { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; padding: .75rem 1rem; background: var(--surface); border-bottom: 1px solid var(--line); }
+.search { max-width: 320px; flex: 1 1 160px; }
+.page { min-width: 0; }
+.stat .value { font-size: 1.75rem; font-weight: 800; margin: .5rem 0; font-variant-numeric: tabular-nums; }
+.chart { position: relative; height: 270px; }
+.up { color: #059669; }
+.down { color: #d97706; }
+.badge-demo { padding: .3rem .75rem; border-radius: 99px; background: var(--lavender); color: #14213d; font-size: .85rem; font-weight: 700; }
+.table { --bs-table-bg: transparent; }
+@media (min-width: 992px) {
+  .side { position: fixed; inset: 0 auto 0 0; width: 240px; overflow-y: auto; display: block; }
+  .page { margin-left: 240px; }
+}

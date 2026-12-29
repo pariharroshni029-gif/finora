@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | FINORA</title>
+  <script src="js/theme.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="css/finora.css" rel="stylesheet">
+</head>
+<body>
+  <div class="auth">
+    <aside class="auth-side"><a class="brand" href="index.html"><span aria-hidden="true">F</span>FINORA</a><p class="auth-quote">Small daily entries. A clear monthly picture.</p><p class="small mb-0">Your money, organised.</p></aside>
+    <main class="auth-main">
+      <div class="auth-box">
+        <div class="d-flex justify-content-between mb-4"><a href="index.html">Back to home</a><button type="button" class="btn btn-ghost" data-theme-toggle>Dark mode</button></div>
+        <h1 class="h2">Create your account</h1><p class="muted">It takes under a minute.</p>
+        <form novalidate data-auth="register">
+          <div class="mb-3"><label class="form-label" for="name">Full name</label><input class="form-control" id="name" name="name" type="text" autocomplete="name" required maxlength="80"><div class="invalid-feedback">Enter your name.</div></div>
+          <div class="mb-3"><label class="form-label" for="email">Email</label><input class="form-control" id="email" name="email" type="email" autocomplete="email" required maxlength="120"><div class="invalid-feedback">Enter a valid email address.</div></div>
+          <div class="mb-3"><label class="form-label" for="password">Password</label><div class="input-group has-validation"><input class="form-control" id="password" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="72" pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,72}"><button type="button" class="btn btn-outline-secondary" data-reveal="password">Show</button><div class="invalid-feedback">Use at least 8 characters with a letter and a number.</div></div></div>
+          <div class="mb-3"><label class="form-label" for="confirm">Confirm password</label><div class="input-group has-validation"><input class="form-control" id="confirm" name="confirm" type="password" autocomplete="new-password" required data-match="password"><button type="button" class="btn btn-outline-secondary" data-reveal="confirm">Show</button><div class="invalid-feedback">Passwords must match.</div></div></div>
+          <button class="btn btn-navy w-100" type="submit">Create account</button>
+          <div class="alert alert-info mt-3 d-none" role="status"></div>
+        </form>
+        <p class="mt-4 text-center">Already registered? <a href="login.html">Log in</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

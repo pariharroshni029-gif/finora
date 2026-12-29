@@ -1,0 +1,5 @@
+package com.finora.entity;
+
+public enum Category {
+    FOOD, SHOPPING, TRANSPORT, EDUCATION, ENTERTAINMENT, HEALTHCARE, BILLS, SALARY, FREELANCE, OTHER
+}

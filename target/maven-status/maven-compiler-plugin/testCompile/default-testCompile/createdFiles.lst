@@ -1,0 +1,4 @@
+com\finora\service\TransactionServiceTest.class
+com\finora\service\PlanningServiceTest.class
+com\finora\service\RegistrationServiceTest.class
+com\finora\service\StatusServiceTest.class
